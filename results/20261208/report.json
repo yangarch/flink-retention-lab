@@ -1,0 +1,1041 @@
+{
+  "status": "passed",
+  "executed_at": "2026-12-08T08:31:40.589515+00:00",
+  "job_id": "f2b820d7dd793dc80e179d86a3554c6d",
+  "checkpoint": {
+    "className": "completed",
+    "id": 1,
+    "status": "COMPLETED",
+    "is_savepoint": false,
+    "savepointFormat": null,
+    "trigger_timestamp": 1796718640296,
+    "latest_ack_timestamp": 1796718640325,
+    "checkpointed_size": 13553,
+    "state_size": 13553,
+    "end_to_end_duration": 29,
+    "alignment_buffered": 0,
+    "processed_data": 0,
+    "persisted_data": 0,
+    "num_subtasks": 3,
+    "num_acknowledged_subtasks": 3,
+    "checkpoint_type": "CHECKPOINT",
+    "tasks": {},
+    "external_path": "file:/checkpoints/f2b820d7dd793dc80e179d86a3554c6d/chk-1",
+    "discarded": false
+  },
+  "restored": {
+    "id": 1,
+    "restore_timestamp": 1796718685175,
+    "is_savepoint": false,
+    "external_path": "file:/checkpoints/f2b820d7dd793dc80e179d86a3554c6d/chk-1"
+  },
+  "expected": [
+    {
+      "game_id": "alpha",
+      "cohort_date": "2026-12-06",
+      "activity_date": "2026-12-07",
+      "installed_users": 1,
+      "returned_users": 0
+    },
+    {
+      "game_id": "alpha",
+      "cohort_date": "2026-12-07",
+      "activity_date": "2026-12-08",
+      "installed_users": 6,
+      "returned_users": 6
+    },
+    {
+      "game_id": "beta",
+      "cohort_date": "2026-12-07",
+      "activity_date": "2026-12-08",
+      "installed_users": 1,
+      "returned_users": 1
+    }
+  ],
+  "actual": [
+    {
+      "game_id": "alpha",
+      "cohort_date": "2026-12-06",
+      "activity_date": "2026-12-07",
+      "installed_users": 1,
+      "returned_users": 0
+    },
+    {
+      "game_id": "alpha",
+      "cohort_date": "2026-12-07",
+      "activity_date": "2026-12-08",
+      "installed_users": 6,
+      "returned_users": 6
+    },
+    {
+      "game_id": "beta",
+      "cohort_date": "2026-12-07",
+      "activity_date": "2026-12-08",
+      "installed_users": 1,
+      "returned_users": 1
+    }
+  ],
+  "dashboard": [
+    {
+      "game_id": "alpha",
+      "cohort_date": "2026-12-06",
+      "activity_date": "2026-12-07",
+      "installed_users": 1,
+      "returned_users": 0,
+      "d1_percent": 0.0
+    },
+    {
+      "game_id": "alpha",
+      "cohort_date": "2026-12-07",
+      "activity_date": "2026-12-08",
+      "installed_users": 6,
+      "returned_users": 6,
+      "d1_percent": 100.0
+    },
+    {
+      "game_id": "beta",
+      "cohort_date": "2026-12-07",
+      "activity_date": "2026-12-08",
+      "installed_users": 1,
+      "returned_users": 1,
+      "d1_percent": 100.0
+    }
+  ],
+  "audit": [
+    {
+      "game_id": "alpha",
+      "user_id": "a",
+      "event_id": "a-install",
+      "reason": "installed",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "a",
+      "event_id": "a-login",
+      "reason": "conflicting_event",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "a",
+      "event_id": "a-login",
+      "reason": "duplicate_event",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "a",
+      "event_id": "a-login",
+      "reason": "returned_d1",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "a",
+      "event_id": "a-repeat",
+      "reason": "repeat_login",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "a",
+      "event_id": "a-repeat2",
+      "reason": "repeat_login",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "b",
+      "event_id": "b-conflict-install",
+      "reason": "conflicting_install",
+      "event_date": "2026-12-06"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "b",
+      "event_id": "b-install",
+      "reason": "installed",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "b",
+      "event_id": "b-login",
+      "reason": "duplicate_event",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "b",
+      "event_id": "b-login",
+      "reason": "returned_d1",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "b",
+      "event_id": "b-repeat-install",
+      "reason": "repeat_install",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "b",
+      "event_id": "b-same-day",
+      "reason": "outside_d1",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "c",
+      "event_id": "c-install",
+      "reason": "installed",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "c",
+      "event_id": "c-login",
+      "reason": "returned_d1",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "d",
+      "event_id": "d-early-login",
+      "reason": "pending_install",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "d",
+      "event_id": "d-install",
+      "reason": "installed_with_pending_return",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "e",
+      "event_id": "e-day2",
+      "reason": "outside_d1",
+      "event_date": "2026-12-09"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "e",
+      "event_id": "e-install",
+      "reason": "installed",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "e",
+      "event_id": "e-late",
+      "reason": "returned_d1",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "f",
+      "event_id": "f-early-login",
+      "reason": "pending_install",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "f",
+      "event_id": "f-install",
+      "reason": "installed_with_pending_return",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "z",
+      "event_id": "z-day2",
+      "reason": "outside_d1",
+      "event_date": "2026-12-08"
+    },
+    {
+      "game_id": "alpha",
+      "user_id": "z",
+      "event_id": "z-install",
+      "reason": "installed",
+      "event_date": "2026-12-06"
+    },
+    {
+      "game_id": "beta",
+      "user_id": "a",
+      "event_id": "a-install",
+      "reason": "installed",
+      "event_date": "2026-12-07"
+    },
+    {
+      "game_id": "beta",
+      "user_id": "a",
+      "event_id": "beta-login",
+      "reason": "returned_d1",
+      "event_date": "2026-12-08"
+    }
+  ],
+  "trace": [
+    {
+      "phase": "installs",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "a",
+          "event_id": "a-install",
+          "kind": "install",
+          "event_time": "2026-12-07T12:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "b",
+          "event_id": "b-install",
+          "kind": "install",
+          "event_time": "2026-12-07T12:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "c",
+          "event_id": "c-install",
+          "kind": "install",
+          "event_time": "2026-12-07T12:00:00+09:00"
+        },
+        {
+          "game_id": "beta",
+          "user_id": "a",
+          "event_id": "a-install",
+          "kind": "install",
+          "event_time": "2026-12-07T12:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "z",
+          "event_id": "z-install",
+          "kind": "install",
+          "event_time": "2026-12-06T12:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "installs",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 3,
+          "returned_users": 0
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 0
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 3,
+          "returned_users": 0
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 0
+        }
+      ]
+    },
+    {
+      "phase": "first_return",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "a",
+          "event_id": "a-login",
+          "kind": "login",
+          "event_time": "2026-12-08T09:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "a",
+          "event_id": "a-login",
+          "kind": "login",
+          "event_time": "2026-12-08T09:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "a",
+          "event_id": "a-repeat",
+          "kind": "login",
+          "event_time": "2026-12-08T10:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "b",
+          "event_id": "b-same-day",
+          "kind": "login",
+          "event_time": "2026-12-07T15:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "z",
+          "event_id": "z-day2",
+          "kind": "login",
+          "event_time": "2026-12-08T09:00:00+09:00"
+        },
+        {
+          "game_id": "beta",
+          "user_id": "a",
+          "event_id": "beta-login",
+          "kind": "login",
+          "event_time": "2026-12-08T09:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "first_return",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 3,
+          "returned_users": 1
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 3,
+          "returned_users": 1
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "login_before_install",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "d",
+          "event_id": "d-early-login",
+          "kind": "login",
+          "event_time": "2026-12-08T11:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "f",
+          "event_id": "f-early-login",
+          "kind": "login",
+          "event_time": "2026-12-08T11:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "login_before_install",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 3,
+          "returned_users": 1
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 3,
+          "returned_users": 1
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "late_install_d",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "d",
+          "event_id": "d-install",
+          "kind": "install",
+          "event_time": "2026-12-07T13:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "late_install_d",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 4,
+          "returned_users": 2
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 4,
+          "returned_users": 2
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "late_install_e",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "e",
+          "event_id": "e-install",
+          "kind": "install",
+          "event_time": "2026-12-07T13:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "late_install_e",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 5,
+          "returned_users": 2
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 5,
+          "returned_users": 2
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "after_checkpoint",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "b",
+          "event_id": "b-login",
+          "kind": "login",
+          "event_time": "2026-12-08T13:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "after_checkpoint",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 5,
+          "returned_users": 3
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 5,
+          "returned_users": 3
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "during_outage",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "c",
+          "event_id": "c-login",
+          "kind": "login",
+          "event_time": "2026-12-08T14:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "b",
+          "event_id": "b-login",
+          "kind": "login",
+          "event_time": "2026-12-08T13:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "a",
+          "event_id": "a-repeat2",
+          "kind": "login",
+          "event_time": "2026-12-08T14:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "recovered",
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 5,
+          "returned_users": 4
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "install_after_recovery",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "f",
+          "event_id": "f-install",
+          "kind": "install",
+          "event_time": "2026-12-07T13:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "install_after_recovery",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 5
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 5
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "day_boundary",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "e",
+          "event_id": "e-day2",
+          "kind": "login",
+          "event_time": "2026-12-08T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "check": "day_boundary",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 5
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 5
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "delayed_day1",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "e",
+          "event_id": "e-late",
+          "kind": "login",
+          "event_time": "2026-12-08T14:59:59Z"
+        }
+      ]
+    },
+    {
+      "check": "delayed_day1",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 6
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 6
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    },
+    {
+      "phase": "conflicts",
+      "records": [
+        {
+          "game_id": "alpha",
+          "user_id": "a",
+          "event_id": "a-login",
+          "kind": "login",
+          "event_time": "2026-12-08T09:01:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "b",
+          "event_id": "b-repeat-install",
+          "kind": "install",
+          "event_time": "2026-12-07T12:00:00+09:00"
+        },
+        {
+          "game_id": "alpha",
+          "user_id": "b",
+          "event_id": "b-conflict-install",
+          "kind": "install",
+          "event_time": "2026-12-06T12:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "check": "conflicts",
+      "expected": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 6
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ],
+      "actual": [
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-06",
+          "activity_date": "2026-12-07",
+          "installed_users": 1,
+          "returned_users": 0
+        },
+        {
+          "game_id": "alpha",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 6,
+          "returned_users": 6
+        },
+        {
+          "game_id": "beta",
+          "cohort_date": "2026-12-07",
+          "activity_date": "2026-12-08",
+          "installed_users": 1,
+          "returned_users": 1
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "Dockerfile": "eafa20b938a342d18b18a677bf33ba0077e0122bd8723a75894623c1bbfced1d",
+    "compose.yaml": "800794236ef434621fd5bd041830dcdcd95ccec29d07834e948da386348ded1a",
+    "lab.py": "17a1d31014aaa638710523f45b68bab1f635d192ad05ee406ca4291f0c420b71",
+    "pom.xml": "d24091b4397b25e8fdfa715e7e76ec744e338c6f39cdc81c6379125840e19411",
+    "scenario.py": "6a19bc2a309ae46692b8f67f7347d70be47442a610ea40f9ad70ba91cd6d1d98",
+    "schema.sql": "154a7b9543a80d3d696b41651e73b319194fc8ff1ea2de553bd1d6af7f8f50a9",
+    "src/main/java/net/yangarch/retention/RetentionJob.java": "6dda1a0b094dc0d11da08a4c5fb6ba2682ddb82ce0c777e7bfe6da5ba4bfbb35",
+    "src/test/java/net/yangarch/retention/RetentionContractTest.java": "d38217944a67648446498658335a4954effaea3519eb30b6b282de1d1323570b"
+  },
+  "images": "[{\"ID\":\"sha256:4ceccc577f03f51f6af8dbfda55194d0d892f4fa7913ffbded567ce3895622ed\",\"ContainerName\":\"flink-retention-lab-kafka-1\",\"Repository\":\"apache/kafka\",\"Tag\":\"3.9.1\",\"Platform\":\"linux/arm64\",\"Size\":216066052,\"Created\":\"2025-05-12T06:42:14.743217065Z\",\"LastTagTime\":\"2026-12-08T07:59:45.085839886Z\"},{\"ID\":\"sha256:0e779978244a7fa0dd2377343c85f79736c163444f913ce749f13d59fe2be649\",\"ContainerName\":\"flink-retention-lab-jobmanager-1\",\"Repository\":\"flink-retention-lab\",\"Tag\":\"local\",\"Platform\":\"linux/arm64\",\"Size\":596527371,\"Created\":\"2026-12-08T08:29:59.437248303Z\",\"LastTagTime\":\"2026-12-08T08:30:16.889119297Z\"},{\"ID\":\"sha256:0e779978244a7fa0dd2377343c85f79736c163444f913ce749f13d59fe2be649\",\"ContainerName\":\"flink-retention-lab-taskmanager-1\",\"Repository\":\"flink-retention-lab\",\"Tag\":\"local\",\"Platform\":\"linux/arm64\",\"Size\":596527371,\"Created\":\"2026-12-08T08:29:59.437248303Z\",\"LastTagTime\":\"2026-12-08T08:30:16.889119297Z\"},{\"ID\":\"sha256:4e6e670bb069649261c9c18031f0aded7bb249a5b6664ddec29c013a89310d50\",\"ContainerName\":\"flink-retention-lab-postgres-1\",\"Repository\":\"postgres\",\"Tag\":\"16-alpine\",\"Platform\":\"linux/arm64/v8\",\"Size\":108192428,\"Created\":\"2026-04-21T23:11:19.205116613Z\",\"LastTagTime\":\"2026-04-28T05:13:54.309699043Z\"}]\n\n",
+  "guarantee": "Checkpointed state + at-least-once absolute JDBC upserts; final equality, no transactional E2E claim"
+}

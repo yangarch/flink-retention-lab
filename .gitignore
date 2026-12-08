@@ -1,0 +1,7 @@
+target/
+.m2/
+__pycache__/
+*.pyc
+results/latest/
+.env
+.DS_Store

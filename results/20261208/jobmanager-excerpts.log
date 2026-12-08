@@ -1,0 +1,5 @@
+jobmanager-1  | 2026-12-08 08:30:40,333 INFO  org.apache.flink.runtime.checkpoint.CheckpointCoordinator    [] - Completed checkpoint 1 for job f2b820d7dd793dc80e179d86a3554c6d (13596 bytes, checkpointDuration=36 ms, finalizationTime=1 ms).
+jobmanager-1  | 2026-12-08 08:31:23,141 INFO  org.apache.flink.runtime.jobmaster.JobMaster                 [] - Heartbeat of TaskManager with id 172.22.0.5:41673-3ceceb timed out.
+jobmanager-1  | java.util.concurrent.TimeoutException: Heartbeat of TaskManager with id 172.22.0.5:41673-3ceceb timed out.
+jobmanager-1  | 2026-12-08 08:31:23,164 INFO  org.apache.flink.runtime.jobmaster.JobMaster                 [] - Disconnect TaskExecutor 172.22.0.5:41673-3ceceb because: Heartbeat of TaskManager with id 172.22.0.5:41673-3ceceb timed out.
+jobmanager-1  | 2026-12-08 08:31:25,175 INFO  org.apache.flink.runtime.checkpoint.CheckpointCoordinator    [] - Restoring job f2b820d7dd793dc80e179d86a3554c6d from Checkpoint 1 @ 1796718640296 for f2b820d7dd793dc80e179d86a3554c6d located at file:/checkpoints/f2b820d7dd793dc80e179d86a3554c6d/chk-1.

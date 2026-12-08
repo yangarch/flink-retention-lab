@@ -1,0 +1,5 @@
+{"game_id": "alpha", "user_id": "a", "event_id": "a-install", "kind": "install", "event_time": "2026-12-07T12:00:00+09:00"}
+{"game_id": "alpha", "user_id": "b", "event_id": "b-install", "kind": "install", "event_time": "2026-12-07T12:00:00+09:00"}
+{"game_id": "alpha", "user_id": "c", "event_id": "c-install", "kind": "install", "event_time": "2026-12-07T12:00:00+09:00"}
+{"game_id": "beta", "user_id": "a", "event_id": "a-install", "kind": "install", "event_time": "2026-12-07T12:00:00+09:00"}
+{"game_id": "alpha", "user_id": "z", "event_id": "z-install", "kind": "install", "event_time": "2026-12-06T12:00:00+09:00"}

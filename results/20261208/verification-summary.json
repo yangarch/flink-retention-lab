@@ -1,0 +1,11 @@
+{
+  "java": {
+    "tests": 4,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "python_reference_tests": 3,
+  "integration": "report.json",
+  "origin": "Codex implemented and verified locally; user hands-on confirmation pending"
+}

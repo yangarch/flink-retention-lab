@@ -1,0 +1,6 @@
+{"game_id": "alpha", "user_id": "a", "event_id": "a-login", "kind": "login", "event_time": "2026-12-08T09:00:00+09:00"}
+{"game_id": "alpha", "user_id": "a", "event_id": "a-login", "kind": "login", "event_time": "2026-12-08T09:00:00+09:00"}
+{"game_id": "alpha", "user_id": "a", "event_id": "a-repeat", "kind": "login", "event_time": "2026-12-08T10:00:00+09:00"}
+{"game_id": "alpha", "user_id": "b", "event_id": "b-same-day", "kind": "login", "event_time": "2026-12-07T15:00:00+09:00"}
+{"game_id": "alpha", "user_id": "z", "event_id": "z-day2", "kind": "login", "event_time": "2026-12-08T09:00:00+09:00"}
+{"game_id": "beta", "user_id": "a", "event_id": "beta-login", "kind": "login", "event_time": "2026-12-08T09:00:00+09:00"}
